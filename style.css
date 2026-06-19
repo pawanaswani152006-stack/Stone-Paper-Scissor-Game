@@ -1,0 +1,221 @@
+*{
+    border:border-box;
+    font-family:arial;
+    margin:0px;
+}
+#page1{
+    height:100vh;
+    width:100vw;
+    background-color:rgb(79, 136, 150);
+}
+@keyframes flip{
+    from{
+        /* transform:translateX(0deg); */
+        trasform:rotateY(0deg);
+    }
+    to{
+        transform:rotateY(90deg);
+    }
+}
+#page1Head{
+    height:10vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:5vw;
+    text-decoration:underline;
+    background-color:transparent;
+    color:rgb(214, 244, 249);
+}
+
+main{
+    height:90vh;
+    width:100vw;
+    background-color:rgb(79, 136, 150);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+}
+#box1{
+    height:75vh;
+    width:75vw;
+    background-color:rgb(31, 91, 101);
+    border-radius:5vw;
+    display:flex;
+    /* flex-direction:column; */
+    justify-content:flex-start;
+    /* align-items:center; */
+    flex-wrap:wrap;
+}
+#mainImage{
+    height:65vh;
+    width:75vw;
+    background-image:url("mainImage.jpg");
+    background-size:contain;
+    background-size:75vw 65vh;
+    background-repeat:no-repeat;
+}
+#play{
+    height:8vh;
+    width:45vw;
+    background-color:rgb(31, 91, 101);
+    border-radius:5vw;
+    font-size:7vw;
+    color:rgb(214, 244, 249);
+}
+#para1{
+    color:rgb(214, 244, 249);
+    font-size:7vw;
+}
+#box2{
+    height:10vh;
+    width:75vw;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+#page2{
+    height:100vh;
+    width:100vw;
+    background-color:rgb(79, 136, 150);
+    display:none;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-content:flex-start;
+    transform:rotateY(90deg);
+}
+@keyframes flip2{
+    from{
+        transform:rotateY(90deg);
+    }
+    to{
+        transform:rotateY(0deg);
+    }
+}
+#page2Head{
+    height:8vh;
+    width:100vw;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:15vw;
+    color:rgb(214, 244, 249);
+}
+#playArea{
+    height:84vh;
+    width:95vw;
+    background-color:beige;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    align-items:center;
+}
+#forRed{
+    height:10vh;
+    width:90vw;
+    background-color:red;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-around;
+    align-items:center;
+    border-radius:3vw;
+}
+@keyframes redWin{
+    from{
+        background-color:red;
+    }
+    to{
+        background-color:white;
+    }
+}
+#battleField{
+    height:61vh;
+    width:90vw;
+    background-image:url("battleField.jpg");
+    background-repeat:no-repeat;
+    background-size:100% 61vh;
+    border-radius:3vw;
+}
+#forBlue{
+    height:10vh;
+    width:90vw;
+    background-color:blue;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-around;
+    align-items:center;
+    border-radius:3vw;
+}
+@keyframes blueWin{
+    from{
+        background-color:blue;
+    }
+    to{
+        background-color:white;
+    }
+}
+.selectionBlue,.selectionRed{
+    height:9vh;
+    width:20vw;
+    border-radius:50%;
+    background-color:purple
+    /* border:none; */
+}
+#comments{
+    position:absolute;
+    z-index:2;
+    width:100vw;
+    height:10vh;
+    top:45vh;
+    background-color:rgba(79, 136, 150,0.9);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    font-size:7vw;
+    border-radius:3vw;
+    color:rgb(214, 244, 249);
+}
+#selectButton{
+    height:7vh;
+    width:100vw;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.select{
+    height:5vh;
+    width:35vw;
+    border-radius:3vw;
+    font-size:7vw;
+    background-color:rgba(31, 91, 101,0.9);
+    color:rgb(214, 244, 249);
+}
+#select2{
+    display:none;
+}
+#count{
+    font-size:0vw;
+    display:none;
+}
+@keyframes countAnimation{
+    from{
+        font-size:0vw;
+    }
+    to{
+        font-size:30vw;
+    }
+}
+#stone1,#stone2{
+    background-image:url("stone2.webp");
+    background-size:cover;
+}
+#paper1,#paper2{
+    background-image:url("paper2.avif");
+    background-size:cover;
+}
+#scissor1,#scissor2{
+    background-image:url("scissor3.webp");
+    background-size:cover;
+}
